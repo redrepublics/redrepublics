@@ -71,16 +71,15 @@ Project includes:
 - Validation of submitted form data
 - Explicit waits
 
-## 📚 Education & Professional Development
+## 🎓 Education & Professional Development
 
-| Platform | Focus |
+| Platform | Program |
 |:---|:---|
-| SkillFactory | Python Test Automation |
-| QA.GURU | Python & Selenium |
-| Be-tester | Manual Testing |
-| OTUS | Load Testing |
-| Stepik | AI & LLM Testing |
-
+| <img src="https://www.google.com/s2/favicons?domain=skillfactory.ru&sz=64" width="20" height="20" alt="SkillFactory"/> **[SkillFactory](https://skillfactory.ru/)** | Python Test Automation |
+| <img src="https://www.google.com/s2/favicons?domain=qa.guru&sz=64" width="20" height="20" alt="QA.GURU"/> **[QA.GURU](https://qa.guru/)** | Python & Selenium |
+| <img src="https://www.google.com/s2/favicons?domain=be-tester.com&sz=64" width="20" height="20" alt="Be-tester"/> **[Be-tester](https://be-tester.com/)** | Manual Testing |
+| <img src="https://www.google.com/s2/favicons?domain=otus.ru&sz=64" width="20" height="20" alt="OTUS"/> **[OTUS](https://otus.ru/)** | Load Testing |
+| <img src="https://www.google.com/s2/favicons?domain=stepik.org&sz=64" width="20" height="20" alt="Stepik"/> **[Stepik](https://stepik.org/)** | AI & LLM Testing |
 ## 📊 GitHub
 
 [![GitHub](https://img.shields.io/badge/GitHub-redrepublics-181717?style=for-the-badge&logo=github)](https://github.com/redrepublics)
