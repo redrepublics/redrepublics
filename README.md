@@ -78,7 +78,6 @@ Project includes:
 | <img src="https://www.google.com/s2/favicons?domain=qa.guru&sz=64" width="20" height="20" alt="QA.GURU"/> **[QA.GURU](https://qa.guru/)** | Python & Selenium, Pytest |
 | <img src="https://www.google.com/s2/favicons?domain=skillfactory.ru&sz=64" width="20" height="20" alt="SkillFactory"/> **[SkillFactory](https://skillfactory.ru/)** | Python Test Automation |
 | <img src="https://www.google.com/s2/favicons?domain=qa.guru&sz=64" width="20" height="20" alt="QA.GURU"/> **[QA.GURU](https://qa.guru/)** | Python & Selenium |
-- [![Be-tester](https://static.tildacdn.com/tild3361-3963-4762-a462-363838316365/vertical_tagline_on_.png)](https://be-tester.ru/) **[Be-tester](https://be-tester.ru/)** — Manual Testing
 | <img src="https://www.google.com/s2/favicons?domain=otus.ru&sz=64" width="20" height="20" alt="OTUS"/> **[OTUS](https://otus.ru/)** | Load Testing |
 | <img src="https://www.google.com/s2/favicons?domain=stepik.org&sz=64" width="20" height="20" alt="Stepik"/> **[Stepik](https://stepik.org/)** | AI & LLM Testing |
 ## 📊 GitHub
