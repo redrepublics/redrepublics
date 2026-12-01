@@ -1,83 +1,90 @@
 # Vladislav Zherebyov
 
-### Senior QA Engineer | Manual Testing | Python Test Automation
+### Senior QA Engineer | Manual QA | Python Test Automation
 
-**8+ years in QA · 19+ years in IT**
+![QA](https://img.shields.io/badge/QA-Engineer-2F80ED?style=flat-square)
+![Experience](https://img.shields.io/badge/QA_Experience-8%2B_years-27AE60?style=flat-square)
+![IT](https://img.shields.io/badge/IT_Experience-19%2B_years-6C63FF?style=flat-square)
 
-Quality Assurance Engineer with experience in manual testing, API testing, microservices, and integration testing. Focused on test design, defect analysis, troubleshooting, and improving software quality.
+Quality Assurance Engineer with 8+ years of experience in software testing and 19+ years in IT.
 
-Currently expanding automation skills with Python, Pytest, and Selenium WebDriver.
+Experienced in manual testing, API testing, microservices, integration testing, and test design. Currently developing test automation skills using Python, Selenium WebDriver, and Pytest.
 
 ---
 
-## Professional Profile
+## 👨‍💻 About Me
 
-- 8+ years of experience in Quality Assurance
+- 8+ years of professional experience in QA
 - 19+ years of experience in IT
-- Manual and functional testing
-- API and microservices testing
-- Integration and regression testing
-- Test design, documentation, and defect analysis
-- Developing UI test automation with Python
+- Manual, functional, regression, and integration testing
+- API testing and microservices
+- Test design and test documentation
+- Defect analysis and troubleshooting
+- Learning and practicing Python test automation
 
-## Tech Stack & Tools
+## 🛠️ Tech Stack
 
-\<table>   \<tr>     \<td width="50%" valign="top">       \<h3>Testing & Automation\</h3>       \<p>         \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>         \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" alt="Selenium"/>         \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)" alt="Pytest"/>       \</p>       \<p>         Manual Testing · API Testing · UI Testing       \</p>     \</td>     \<td width="50%" valign="top">       \<h3>Testing Practices\</h3>       \<p>         \<img src="[https://img.shields.io/badge/Functional%20Testing-555555?style=for-the-badge](https://img.shields.io/badge/Functional%20Testing-555555?style=for-the-badge)" alt="Functional Testing"/>         \<img src="[https://img.shields.io/badge/Regression%20Testing-555555?style=for-the-badge](https://img.shields.io/badge/Regression%20Testing-555555?style=for-the-badge)" alt="Regression Testing"/>         \<img src="[https://img.shields.io/badge/Integration%20Testing-555555?style=for-the-badge](https://img.shields.io/badge/Integration%20Testing-555555?style=for-the-badge)" alt="Integration Testing"/>       \</p>       \<p>         Test Design · Bug Reporting · Test Documentation       \</p>     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>Architecture & Quality\</h3>       \<p>         \<img src="[https://img.shields.io/badge/API%20Testing-6C3483?style=for-the-badge](https://img.shields.io/badge/API%20Testing-6C3483?style=for-the-badge)" alt="API Testing"/>         \<img src="[https://img.shields.io/badge/Microservices-2874A6?style=for-the-badge](https://img.shields.io/badge/Microservices-2874A6?style=for-the-badge)" alt="Microservices"/>       \</p>       \<p>         Service Integration · Defect Analysis · Troubleshooting       \</p>     \</td>     \<td width="50%" valign="top">       \<h3>Tools & Environment\</h3>       \<p>         \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>         \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>         \<img src="[https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge\&logo=pycharm\&logoColor=white)" alt="PyCharm"/>       \</p>     \</td>   \</tr> \</table>
+| Testing & Automation | Tools & Development |
+|:---:|:---:|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white) |
+| **Manual QA** | **Additional Technologies** |
+| ![Manual](https://img.shields.io/badge/Manual_Testing-555555?style=for-the-badge) ![API](https://img.shields.io/badge/API_Testing-6C3483?style=for-the-badge) | ![Faker](https://img.shields.io/badge/Faker-3776AB?style=for-the-badge) ![Microservices](https://img.shields.io/badge/Microservices-2874A6?style=for-the-badge) |
 
-## Python Test Automation
+## 🧪 QA Expertise
 
-Currently developing practical automation skills and building UI testing projects.
+| Area | Skills |
+|:---|:---|
+| Manual Testing | Functional, Regression, Integration |
+| API Testing | API validation, service testing |
+| Microservices | Service interaction, integration testing |
+| Test Design | Test cases, test scenarios, test documentation |
+| Defect Management | Bug reporting, analysis, troubleshooting |
+| Automation | Python, Selenium WebDriver, Pytest |
+| Test Data | Faker, dynamic test data generation |
 
-**Technologies:**
+## 🐍 Python Test Automation
 
-- Python
-- Selenium WebDriver
-- Pytest
-- Faker
-- Git and GitHub
+Currently developing practical UI automation projects using Python.
 
-**Automation practice:**
+**What I practice:**
 
-- UI test automation
-- Working with web elements and locators
-- Explicit waits
+- Selenium WebDriver and browser automation
+- Finding web elements using ID, XPath, and other locators
+- Explicit waits and Expected Conditions
 - Pytest fixtures and `conftest.py`
 - Test parametrization
-- Test data generation
-- Assertions and validation checks
+- Faker for test data generation
+- Assertions and form validation
+- Organizing automated test projects
 
-### Featured Project
+### 📌 Featured Project
 
-[**Selenium UI Form Tests**](https://github.com/redrepublics/selenuim_from_ui_form)
+**[Selenium UI Form Tests](https://github.com/redrepublics/selenuim_from_ui_form)**
 
-Python and Selenium WebDriver project focused on automating web form testing with Pytest.
+UI automation project built with Python, Selenium WebDriver, and Pytest.
 
-## Core Competencies
+Project includes:
+- Login form testing
+- Text Box form testing
+- Dynamic test data generation
+- Pytest fixtures
+- Validation of submitted form data
+- Explicit waits
 
-| Area              | Skills                                    |
-| ----------------- | ----------------------------------------- |
-| Manual Testing    | Functional, Regression, Integration       |
-| API Testing       | API validation, service testing           |
-| Microservices     | Integration and interaction testing       |
-| Test Design       | Test cases, scenarios, test documentation |
-| Defect Management | Bug reporting, analysis, troubleshooting  |
-| Automation        | Python, Selenium WebDriver, Pytest        |
-| Performance       | Performance and load testing              |
+## 📚 Education & Professional Development
 
-## Education & Professional Development
+| Platform | Focus |
+|:---|:---|
+| SkillFactory | Python Test Automation |
+| QA.GURU | Python & Selenium |
+| Be-tester | Manual Testing |
+| OTUS | Load Testing |
+| Stepik | AI & LLM Testing |
 
-- **SkillFactory** — Python Test Automation
-- **QA.GURU** — Python & Selenium
-- **Be-tester** — Manual Testing
-- **OTUS** — Load Testing
-- **Stepik** — AI & LLM Testing
+## 📊 GitHub
 
-## GitHub
-
-
+[![GitHub](https://img.shields.io/badge/GitHub-redrepublics-181717?style=for-the-badge&logo=github)](https://github.com/redrepublics)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Quality · Reliability · Continuous Improvement\</b>
-\</p>
+### Quality • Reliability • Continuous Improvement
