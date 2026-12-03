@@ -164,57 +164,6 @@ Implemented reporting features:
 
 ---
 
-## Professional Experience
-
-### Gazprombank — Senior QA Engineer / Lead QA Engineer
-
-**December 2022 – July 2026**
-
-- Functional, regression, and integration testing of microservices.
-- Backend and REST API testing using Postman and Swagger.
-- Testing asynchronous interactions and integrations through Apache Kafka.
-- Business process testing with Camunda.
-- Test data preparation and validation in PostgreSQL and MS SQL.
-- Log and metrics analysis using Kibana and Grafana.
-- Defect localization across APIs, microservices, integrations, and databases.
-- Requirements analysis, test design, test cases, checklists, and test scenarios.
-- Diagnostics using Docker, Kubernetes, YAML, and Linux CLI.
-- Performance testing with Apache JMeter.
-- Regression automation using Java and Cucumber/Gherkin.
-
-**Key Achievements:**
-
-- Achieved 95% automated test coverage.
-- Reduced manual regression testing effort by 30%.
-- Reduced production performance incidents by 25%.
-- Participated in releasing 10+ microservices into production.
-- Created an onboarding system for new QA engineers.
-
-### NPP System Technologies — QA Engineer
-
-**February 2018 – December 2022**
-
-- Functional, regression, and integration testing of client-server applications.
-- Requirements and business scenario analysis.
-- Development of test cases, test plans, and checklists.
-- Web and desktop application testing.
-- Log analysis and production issue investigation.
-- Test documentation and collaboration with development teams.
-
-### Earlier IT Experience
-
-**System Administrator — NPP System Technologies**  
-February 2016 – February 2018
-
-**Senior Technical Support Engineer — Elesta**  
-June 2013 – December 2015
-
-**Technical Support Engineer — Media Press**  
-January 2007 – August 2012
-
-19+ years of IT experience covering infrastructure support, system administration, troubleshooting, servers, networks, and enterprise IT systems.
-
----
 
 ## Education & Professional Development
 
@@ -225,22 +174,4 @@ January 2007 – August 2012
 - **2022** — GeekBrains: Introduction to Web Security
 - **2021** — GeekBrains: Linux Fundamentals
 
----
 
-## GitHub Activity
-
-I use GitHub to develop practical automation projects, improve Python skills, and explore modern QA tools and approaches.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=redrepublics&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics&layout=compact&hide_border=true&theme=transparent" alt="Top Languages"/>
-</p>
-
----
-
-<p align="center">
-  <b>Quality · Automation · Reliability · Continuous Improvement</b>
-</p>
