@@ -2,117 +2,172 @@
 
 ### Senior QA Engineer | Python Test Automation | API & Backend Testing
 
-![QA Experience](https://img.shields.io/badge/QA_Experience-8%2B_years-2E86C1?style=flat-square)
-![IT Experience](https://img.shields.io/badge/IT_Experience-19%2B_years-6C5CE7?style=flat-square)
-
-Senior QA Engineer with 8+ years of commercial experience in software testing and 19+ years in IT.
-
-Specialized in backend, API, integration, and microservices testing. Experienced in complex system diagnostics across APIs, databases, integrations, and infrastructure.
-
-Currently focusing on Python test automation with **Pytest, Selenium WebDriver, and Requests**, building on a strong background in manual testing, API testing, and Java-based automation.
+<p align="left">
+  <a href="https://github.com/redrepublics">
+    <img src="https://img.shields.io/badge/GitHub-redrepublics-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/владислав-жеребьёв-48879521b">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://career.habr.com/vjerebiov">
+    <img src="https://img.shields.io/badge/Habr-Career-65A3BE?style=for-the-badge" alt="Habr Career"/>
+  </a>
+</p>
 
 ---
 
 ## About Me
 
-- 8+ years of commercial experience in Quality Assurance
-- 19+ years of experience in IT
-- Senior QA / Lead QA experience
-- Backend, REST API, and microservices testing
-- Functional, regression, integration, and acceptance testing
-- Test analysis, test design, and test documentation
-- API and asynchronous integration testing
-- Database validation and SQL queries
+Senior QA Engineer with **8+ years of commercial experience in software testing** and **19+ years in IT**.
+
+My professional background includes backend, API, integration, and microservices testing, as well as test automation and complex system diagnostics.
+
+I have experience working with distributed systems, databases, asynchronous integrations, and enterprise infrastructure.
+
+Currently expanding my Python test automation expertise, focusing on UI and API automation with Python, Selenium WebDriver, Pytest, and Allure Report.
+
+### Core Expertise
+
+- Backend and REST API testing
+- Microservices and integration testing
+- Functional, regression, and acceptance testing
+- Test analysis, test design, and documentation
+- Database validation and SQL
+- Asynchronous integrations and message brokers
 - Log analysis and production troubleshooting
-- Developing Python test automation skills
-
-## Python Test Automation
-
-My current professional development focus is Python-based test automation.
-
-### Main Automation Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=flat-square&logo=python&logoColor=white)
-
-**Areas of practice:**
-
-- UI test automation with Selenium WebDriver
-- Test development and execution with Pytest
-- API automation with Python Requests
-- Pytest fixtures and `conftest.py`
-- Test parametrization
-- Explicit waits and Expected Conditions
-- Web element locators and browser interactions
-- Test data generation with Faker
-- Assertions and response validation
-- Organizing test projects and reusable test components
-
-### Featured Automation Project
-
-**[Selenium UI Form Tests](https://github.com/redrepublics/selenuim_from_ui_form)**
-
-Python-based UI automation project using Selenium WebDriver and Pytest.
-
-**Project covers:**
-- Web form testing
-- Login form validation
-- Text Box form testing
-- Dynamic test data generation with Faker
-- Pytest fixtures
-- Explicit waits
-- Form submission and result validation
+- UI and API test automation
 
 ---
 
-## Technical Skills
+## Technology Stack
 
-### Programming & Automation
+### Python Test Automation
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
+  <img src="https://img.shields.io/badge/Requests-2C5BB4?style=for-the-badge" alt="Requests"/>
+  <img src="https://img.shields.io/badge/Faker-FF6F61?style=for-the-badge" alt="Faker"/>
+</p>
+
+### Test Reporting
+
+<p align="left">
+  <a href="https://allurereport.org/">
+    <img src="https://allurereport.org/public/img/allure-report.svg" height="42" alt="Allure Report"/>
+  </a>
+  <img src="https://img.shields.io/badge/Allure_Report-Test_Reporting-FF6A00?style=for-the-badge" alt="Allure Report"/>
+</p>
+
+- Allure Report integration with Pytest
+- Test steps using `allure.step()`
+- Test organization with `@allure.feature` and `@allure.story`
+- Test execution results and HTML reports
+
+### Previous Automation Experience
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber"/>
+  <img src="https://img.shields.io/badge/Gherkin-5B9A32?style=for-the-badge" alt="Gherkin"/>
+</p>
 
 ### API & Integration Testing
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-555555?style=flat-square)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Camunda](https://img.shields.io/badge/Camunda-FC5D0D?style=flat-square)
+<p align="left">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
+</p>
 
-### Databases & Monitoring
+### Databases, Monitoring & Infrastructure
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MS SQL](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="MS SQL Server"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
+  <img src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana"/>
+  <img src="https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="Apache JMeter"/>
+</p>
 
-### Infrastructure & DevOps Tools
+### Version Control & Collaboration
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence"/>
+</p>
 
-### Test Management & Reporting
+---
 
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure-FF6A00?style=flat-square)
-![JMeter](https://img.shields.io/badge/Apache_JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+## Python Test Automation
+
+My current development focus is building maintainable automated tests using Python and modern testing tools.
+
+### Practical Skills
+
+- UI automation with Selenium WebDriver
+- Test development and execution with Pytest
+- Fixtures and shared test configuration with `conftest.py`
+- Test parametrization with `@pytest.mark.parametrize`
+- Test data generation with Faker
+- Explicit waits and Selenium Expected Conditions
+- XPath and CSS selectors
+- Assertions and validation of UI results
+- Allure test annotations and step reporting
+- Test dependency management with `requirements.txt`
+
+---
+
+## Featured Project
+
+### Selenium UI Form Tests
+
+<a href="https://github.com/redrepublics/selenuim_from_ui_form">
+  <img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github" alt="View project"/>
+</a>
+
+Python-based UI test automation project using Selenium WebDriver and Pytest.
+
+**Project scope:**
+
+- Login form testing
+- Text Box form testing
+- Validation of user input and displayed results
+- Positive and negative test scenarios
+- Dynamic test data generation with Faker
+- Reusable Pytest fixtures
+- Explicit waits and element interaction
+- Allure test reporting
+
+**Project technology stack:**
+
+`Python` `Selenium WebDriver` `Pytest` `Allure Report` `Faker` `Git`
+
+### Allure Reporting
+
+The project uses Allure integration with Pytest to make test execution results easier to analyze.
+
+Implemented reporting features:
+
+- `@allure.feature` and `@allure.story` for test organization
+- `allure.step()` for structured test steps
+- Test execution results in `allure-results`
+- HTML report generation with Allure CLI
+- Exclusion of generated report directories from Git using `.gitignore`
 
 ---
 
 ## Professional Experience
 
 ### Gazprombank — Senior QA Engineer / Lead QA Engineer
+
 **December 2022 – July 2026**
 
 - Functional, regression, and integration testing of microservices.
@@ -129,19 +184,20 @@ Python-based UI automation project using Selenium WebDriver and Pytest.
 
 **Key Achievements:**
 
-- 95% automated test coverage.
+- Achieved 95% automated test coverage.
 - Reduced manual regression testing effort by 30%.
 - Reduced production performance incidents by 25%.
 - Participated in releasing 10+ microservices into production.
 - Created an onboarding system for new QA engineers.
 
 ### NPP System Technologies — QA Engineer
+
 **February 2018 – December 2022**
 
 - Functional, regression, and integration testing of client-server applications.
 - Requirements and business scenario analysis.
-- Test cases, test plans, and checklists development.
-- Web and Desktop application testing.
+- Development of test cases, test plans, and checklists.
+- Web and desktop application testing.
 - Log analysis and production issue investigation.
 - Test documentation and collaboration with development teams.
 
@@ -160,39 +216,28 @@ January 2007 – August 2012
 
 ---
 
-## Core QA Competencies
-
-| Area | Skills & Technologies |
-|---|---|
-| Test Automation | Python, Pytest, Selenium WebDriver, Requests |
-| Previous Automation Experience | Java, Cucumber, Gherkin |
-| API Testing | REST API, Postman, Swagger |
-| Backend Testing | Microservices, integrations, business logic |
-| Messaging | Apache Kafka |
-| Workflow Testing | Camunda |
-| Databases | SQL, PostgreSQL, MS SQL |
-| Monitoring | Kibana, Grafana, logs and metrics |
-| Infrastructure | Docker, Kubernetes, Linux CLI, YAML |
-| Performance Testing | Apache JMeter |
-| Test Management | Jira, Confluence, Allure, Bitbucket |
-| Test Design | Test cases, checklists, test plans, test scenarios |
-
 ## Education & Professional Development
 
-- **2026 — Stepik:** AI Application Testing; QA for LLM; Neural Network and AI Agent Testing; 1C Testing with Vanessa Automation
-- **2023 — SkillFactory:** Python QA Automation Engineer
-- **2022 — Be-tester:** Manual Software Testing
-- **2022 — OTUS:** Load Testing
-- **2022 — GeekBrains:** Introduction to Web Security
-- **2021 — GeekBrains:** Linux Fundamentals
+- **2026** — Stepik: AI Application Testing; QA for LLM; Neural Network and AI Agent Testing; 1C Testing with Vanessa Automation
+- **2023** — SkillFactory: Python QA Automation Engineer
+- **2022** — Be-tester: Manual Software Testing
+- **2022** — OTUS: Load Testing
+- **2022** — GeekBrains: Introduction to Web Security
+- **2021** — GeekBrains: Linux Fundamentals
 
 ---
 
-## GitHub
-
-[![GitHub](https://img.shields.io/badge/GitHub-redrepublics-181717?style=flat-square&logo=github)](https://github.com/redrepublics)
+## GitHub Activity
 
 I use GitHub to develop practical automation projects, improve Python skills, and explore modern QA tools and approaches.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=redrepublics&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics&layout=compact&hide_border=true&theme=transparent" alt="Top Languages"/>
+</p>
 
 ---
 
