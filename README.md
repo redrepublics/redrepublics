@@ -1,5 +1,4 @@
 # Vladislav Zherebyov
-
 ### Senior QA Engineer | Python Test Automation | API & Backend Testing
 
 <p align="center">
@@ -281,7 +280,7 @@ Key areas of expertise:
 ---
 
 <p align="center">
-  <b>QUALITY ENGINEERING · TEST AUTOMATION · BACKEND & API</b>
+  <b>QUALITY ENGINEERING · TEST AUTOMATION · BACKEND & API ·  [🇬🇧 Russian version](https://redrepublics.github.io/)</b>
   <br><br>
   <i>Building reliable software through quality, engineering, and continuous improvement.</i>
 </p>
