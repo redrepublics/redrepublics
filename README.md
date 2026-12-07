@@ -278,7 +278,7 @@ Key areas of expertise:
 </p>
 
 ---
-**[🇬🇧 Russian version →](https://redrepublics.github.io)**
+**[Russian version →](https://redrepublics.github.io)**
 <p align="center">
   <b>QUALITY ENGINEERING · TEST AUTOMATION · BACKEND & API</b>
   <br>  
