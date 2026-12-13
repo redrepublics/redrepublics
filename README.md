@@ -110,8 +110,5 @@ An automation project for testing browser and IP-based geolocation.
 
 ## 📊 GitHub Statistics
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
----
 
-<p align="center">
-  <b>Quality is not just about finding bugs — it's about building confidence in software.</b>
-</p>
+
