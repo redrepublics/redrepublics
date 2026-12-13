@@ -1,188 +1,86 @@
-# Vladislav Zherebyov
+# Hi, I'm a QA Engineer 👋
 
-### Senior QA Engineer | Python Test Automation | API & Backend Testing
+**Senior QA Engineer | Backend & API Testing | Python Test Automation**
 
----
+I am a QA Engineer with **8+ years of commercial experience in software testing** and **19+ years in IT**.
 
-## 👨‍💻 About Me
-
-Senior QA Engineer with **8+ years of commercial experience** in software testing and **19+ years in IT**.
-
-My professional background includes backend, API, integration, and microservices testing, as well as test automation and complex system diagnostics.
-
-I have experience working with distributed systems, databases, asynchronous integrations, and enterprise infrastructure.
-
-Currently expanding my Python test automation expertise, focusing on UI and API automation with Python, Selenium WebDriver, Pytest, Requests, and Allure Report.
-
-### 🎯 Core Expertise
-
-- Backend and REST API testing
-- Microservices and integration testing
-- Functional, regression, and acceptance testing
-- Test analysis, test design, and documentation
-- Database validation and SQL
-- Asynchronous integrations and message brokers
-- Log analysis and production troubleshooting
-- UI and API test automation
+My primary focus is backend testing, API testing, integrations, microservices, and test automation. I combine strong manual testing experience with practical Python automation.
 
 ---
 
-## 🛠 Technology Stack
+## 🛠️ Main Tech Stack
 
-### Python Test Automation
+\<p align="left">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" alt="Selenium"/>   \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)" alt="Pytest"/>   \<img src="[https://img.shields.io/badge/Requests-2C5BB4?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Requests-2C5BB4?style=for-the-badge\&logo=python\&logoColor=white)" alt="Requests"/>   \<img src="[https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge\&logo=allure\&logoColor=white)" alt="Allure"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux"/>   \<img src="[https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge\&logo=yaml\&logoColor=white)" alt="YAML"/>   \<img src="[https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white](https://img.shields.io/badge/JSON-000000?style=for-the-badge\&logo=json\&logoColor=white)" alt="JSON"/> \</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
-  <img src="https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge&logo=python&logoColor=white" alt="Requests"/>
-  <img src="https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white" alt="Allure"/>
-  <img src="https://img.shields.io/badge/Faker-3776AB?style=for-the-badge" alt="Faker"/>
-</p>
+## 🧪 QA Expertise
 
-### API & Backend Testing
-
-<p>
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API"/>
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-</p>
-
-### Databases, Monitoring & Infrastructure
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</p>
-
-### Version Control & Collaboration
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
-
----
-
-## 🐍 Python Test Automation
-
-My current development focus is building maintainable automated tests using Python and modern testing tools.
-
-### Practical Skills
-
-- UI automation with Selenium WebDriver
-- API testing with Python Requests
-- Test development and execution with Pytest
+- Backend, REST API and integration testing
+- Functional, regression, smoke and exploratory testing
+- Microservices and distributed systems testing
+- UI test automation with Python, Selenium and Pytest
+- API automation with Python Requests
+- Test design, test cases and test documentation
+- SQL and database validation
+- Log analysis and defect investigation
+- Test configuration and environment management
 - Page Object Model (POM)
-- Fixtures and shared test configuration with `conftest.py`
-- Test parametrization with `@pytest.mark.parametrize`
-- Test data generation with Faker
-- Explicit waits and Selenium Expected Conditions
-- XPath and CSS selectors
-- Browser permissions and geolocation emulation using Chrome DevTools Protocol
-- Assertions and validation of UI and API responses
-- Pytest markers for test categorization
-- Allure test annotations and step reporting
-- Dependency management with `requirements.txt`
+- Pytest fixtures, hooks and command-line options
+- Allure reporting
 
-### Allure Reporting
+## 🚀 Featured Projects
 
-- `@allure.feature` and `@allure.story` for test organization
-- `@allure.title` for readable test names
-- `allure.step()` for structured test steps
-- Test execution results in `allure-results`
-- HTML report generation with Allure CLI
+### 1. Pytest Environment Resolver
 
----
 
-## 🚀 Featured Project
 
-### Selenium Geolocation Automation
+A Python utility for selecting test environments and loading environment-specific configuration.
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)](https://www.selenium.dev/)
-[![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
-[![Allure](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white)](https://allurereport.org/)
+**Highlights:**
 
-Python-based UI and API test automation project focused on geolocation functionality.
+- Environment selection: `dev`, `test`, `prod`
+- YAML-based environment configuration
+- JSON configuration files
+- Dynamic loading of URLs and test credentials
+- Pytest command-line options and configuration hooks
+- Shared configuration through Pytest fixtures
 
-**Repository:** [selenium-geolocation-automation](https://github.com/redrepublics/selenium-geolocation-automation)
+**Technologies:** Python · Pytest · PyYAML · JSON
 
-**Test application:** [UI Testing Playground — Geolocation](https://uitestingplayground.com/geolocation)
+[View repository →](https://github.com/redrepublics/pytest-env-resolver)
 
-**API:** [ipwho.is](https://ipwho.is/)
+### 2. Selenium Geolocation Automation
 
-#### Project Scope
 
-**UI Automation:**
-- Browser automation using Selenium WebDriver.
-- Geolocation permissions configuration in Chrome.
-- Geolocation emulation using Chrome DevTools Protocol.
-- Interaction with page elements.
-- Explicit waits and UI result validation.
 
-**API Testing:**
-- GET requests using Python Requests.
-- JSON response processing.
-- HTTP status code validation.
-- API response data validation.
-- Country, city, latitude, and longitude checks.
+An automation project for working with browser and IP-based geolocation.
 
-**UI & API Integration:**
-- Retrieving coordinates from the UI test.
-- Retrieving geolocation data from the API.
-- Comparing UI and API coordinates.
-- Understanding the difference between browser geolocation and IP-based geolocation.
+**Highlights:**
 
-**Test Architecture & Reporting:**
-- Page Object Model.
-- Reusable Pytest fixtures.
-- Test categorization with custom Pytest markers.
-- Allure features, stories, titles, and steps.
-- Test execution and reporting with Allure.
+- Browser geolocation emulation
+- Selenium Chrome DevTools Protocol (CDP)
+- IP geolocation lookup
+- UI and API data validation
 
-#### Project Structure
+**Technologies:** Python · Selenium · Pytest · Requests · Chrome DevTools Protocol
 
-```text
-selenium-geolocation-automation/
-│
-├── test_geo_ui_form/
-│   └── TestGeolocation.py
-│
-├── conftest.py
-├── BasePage.py
-├── BaseWaits.py
-├── PageLocators.py
-├── DataPage.py
-├── pytest.ini
-├── requirements.txt
-└── README.md
-```
+[View repository →](https://github.com/redrepublics/selenium-geolocation-automation)
 
-#### Project Technology Stack
+## 📚 Currently Developing
 
-`Python` `Selenium WebDriver` `Pytest` `Requests` `Allure Report` `Chrome DevTools Protocol` `Git`
+- Expanding Python test automation skills
+- Improving UI and API automation approaches
+- Working with test configuration and environment management
+- Exploring reliable automation architecture and test design
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=redrepublics&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=redrepublics\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Stats"/>
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
+\</p>
 
 ---
 
-## 🎓 Education & Professional Development
-
-- **2026** — Stepik: AI Application Testing; QA for LLM; Neural Network and AI Agent Testing; 1C Testing with Vanessa Automation
-- **2023** — SkillFactory: Python QA Automation Engineer
-- **2022** — Be-tester: Manual Software Testing
-- **2022** — OTUS: Load Testing
-- **2022** — GeekBrains: Introduction to Web Security
-- **2021** — GeekBrains: Linux Fundamentals
-
----
-
-## 📫 Contacts
-
-- [LinkedIn](https://www.linkedin.com/in/владислав-жеребьёв-48879521b/)
-- [Habr Career](https://career.habr.com/vjerebiov)
-
----
-
-*Always learning, improving testing practices, and exploring test automation.*
+\<p align="center">
+&#x20; \<b>Quality is not just about finding bugs — it's about building confidence in software.\</b>
+\</p>
