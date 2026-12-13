@@ -110,8 +110,7 @@ An automation project for testing browser and IP-based geolocation.
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=redrepublics&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
+<p align="center">  
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
 </p>
 
