@@ -10,21 +10,17 @@ My main areas of expertise are backend testing, REST API, integrations, microser
 
 ## 🛠️ Main Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" alt="Selenium"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)" alt="Pytest"/>
-&#x20; \<img src="[https://img.shields.io/badge/Requests-2C5BB4?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Requests-2C5BB4?style=for-the-badge\&logo=python\&logoColor=white)" alt="Requests"/>
-&#x20; \<img src="[https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge\&logo=allure\&logoColor=white)" alt="Allure"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC)
+![Requests](https://img.shields.io/badge/Requests-2C5BB4)
+![Allure](https://img.shields.io/badge/Allure-FF6A00)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux"/>
-&#x20; \<img src="[https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge\&logo=yaml\&logoColor=white)" alt="YAML"/>
-&#x20; \<img src="[https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white](https://img.shields.io/badge/JSON-000000?style=for-the-badge\&logo=json\&logoColor=white)" alt="JSON"/>
-\</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1)
+![Git](https://img.shields.io/badge/Git-F05032)
+![Linux](https://img.shields.io/badge/Linux-FCC624)
+![YAML](https://img.shields.io/badge/YAML-CB171E)
+![JSON](https://img.shields.io/badge/JSON-000000)
 
 ---
 
@@ -86,9 +82,12 @@ A Python utility for selecting test environments and loading environment-specifi
 
 **Technologies:**
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square\&logo=pytest\&logoColor=white)" alt="Pytest"/>   \<img src="[https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white](https://img.shields.io/badge/YAML-CB171E?style=flat-square\&logo=yaml\&logoColor=white)" alt="YAML"/>   \<img src="[https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white](https://img.shields.io/badge/JSON-000000?style=flat-square\&logo=json\&logoColor=white)" alt="JSON"/> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC)
+![YAML](https://img.shields.io/badge/YAML-CB171E)
+![JSON](https://img.shields.io/badge/JSON-000000)
 
-[\<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>](https://github.com/redrepublics/pytest-env-resolver)
+[![View Project](https://img.shields.io/badge/GitHub-181717)](https://github.com/redrepublics/pytest-env-resolver)
 
 ---
 
@@ -105,14 +104,12 @@ An automation project for testing browser and IP-based geolocation.
 
 **Technologies:**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=flat-square\&logo=selenium\&logoColor=white)" alt="Selenium"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square\&logo=pytest\&logoColor=white)" alt="Pytest"/>
-&#x20; \<img src="[https://img.shields.io/badge/Requests-2C5BB4?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Requests-2C5BB4?style=flat-square\&logo=python\&logoColor=white)" alt="Requests"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC)
+![Requests](https://img.shields.io/badge/Requests-2C5BB4)
 
-[\<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>](https://github.com/redrepublics/selenium-geolocation-automation)
+[![View Project](https://img.shields.io/badge/GitHub-181717)](https://github.com/redrepublics/selenium-geolocation-automation)
 
 ---
 
@@ -125,15 +122,10 @@ An automation project for testing browser and IP-based geolocation.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=redrepublics&show_icons=true&theme=github_dark&hide_border=true&hide=rank](https://github-readme-stats.vercel.app/api?username=redrepublics\&show_icons=true\&theme=github_dark\&hide_border=true\&hide=rank)" alt="GitHub Statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=redrepublics\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
-\</p>
+[View my GitHub profile](https://github.com/redrepublics)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Quality is not just about finding bugs — it's about building confidence in software. 🚀\</b>
-\</p>
+**Quality is not just about finding bugs — it's about building confidence in software. 🚀**
