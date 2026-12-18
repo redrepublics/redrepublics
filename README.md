@@ -1,185 +1,129 @@
-# 👋 Hi, I'm Vladislav
+<div align="center">
 
-### Senior QA Engineer | Backend & API Testing | Python Automation | AI & Local Development
+# Hi, I'm redrepublics 👋
 
-8+ years in commercial software testing · 19+ years in IT
+### Python Developer · QA Automation · AI Applications
 
-I specialize in backend quality assurance, API and integration testing, microservices, databases, and test automation.
+I build Python tools, automate testing workflows, and develop practical applications powered by local AI.
 
-I also enjoy building practical tools with Python — from test automation utilities to local AI applications. I believe strong engineering comes from understanding how systems work, validating their behavior, and continuously improving them.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![QA Automation](https://img.shields.io/badge/Focus-QA%20Automation-0A9EDC?style=flat&logo=pytest&logoColor=white)](https://docs.pytest.org/)
+[![AI](https://img.shields.io/badge/Focus-AI%20%26%20LLM-7B61FF?style=flat)](https://ollama.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-redrepublics-181717?style=flat&logo=github)](https://github.com/redrepublics)
 
----
-
-## 🧰 TECHNOLOGY STACK
-
-### Programming & Development
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
-
-### QA & Test Automation
-
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge&logo=python&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=qameta&logoColor=white)
-
-### AI & Local LLM
-
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Qwen](https://img.shields.io/badge/Qwen3-8B-6E56CF?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### Tools & Infrastructure
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![PyInstaller](https://img.shields.io/badge/PyInstaller-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Python Libraries & Document Processing
-
-- `pypdf` — PDF text extraction
-- `python-docx` — DOCX document processing
-- `Requests` — HTTP requests and API communication
-- `PyInstaller` — packaging Python applications into executable files
+</div>
 
 ---
 
-## 🧪 QA EXPERTISE
+## 👨‍💻 About
 
-| Domain | Focus Areas |
+My main areas of interest are **Python test automation, software development, and artificial intelligence**.
+
+I build practical tools — from scripts and command-line utilities to applications powered by locally running AI models. I value clear architecture, reproducible workflows, useful documentation, and solutions that address real tasks.
+
+- 🧪 **QA & Test Automation** — Python-based automated testing, test design, regression checks, and maintainable test workflows.
+- 🐍 **Python Development** — scripting, application logic, CLI utilities, integrations, and data processing.
+- 🤖 **Artificial Intelligence** — local LLMs, AI-powered applications, model integration, and multimodal workflows.
+- ⚙️ **Automation & Tooling** — reducing repetitive work with scripts and purpose-built utilities.
+- 🖥️ **Windows Tools** — applications and automation for the Windows environment.
+
+## 🚀 Featured Project
+
+### [LocalMind](https://github.com/redrepublics/LocalMind)
+
+**A local AI workspace for chatting with models running on your own computer.**
+
+LocalMind combines a chat interface with Ollama and local AI models. It can select a model for text or image tasks, process documents, and store conversation history locally.
+
+**Highlights**
+- 💬 Chat with locally hosted language models.
+- 🧠 Automatic model selection for text and image input.
+- 🖼️ Image understanding through a vision model.
+- 📄 Document processing.
+- 🗃️ Local conversation storage with SQLite.
+- ⚡ Streaming responses.
+- 📦 Windows executable build.
+
+**Stack:** Python · Streamlit · Ollama · Qwen · SQLite · PyInstaller
+
+[![Explore LocalMind](https://img.shields.io/badge/Explore-LocalMind-2E8B57?style=for-the-badge&logo=github)](https://github.com/redrepublics/LocalMind)
+
+## 🧪 QA Automation & Testing
+
+I’m particularly interested in making testing repeatable, maintainable, and useful throughout the development lifecycle.
+
+- Python test automation.
+- Unit, integration, API, and end-to-end testing.
+- Fixtures, parametrization, test data, and mocking.
+- Regression testing and defect reproduction.
+- Test reporting and CI workflows.
+- Maintainable test architecture and clear documentation.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
+
+*These badges represent the testing ecosystem and areas of focus. Specific tools used in each project should be described in that repository.*
+
+## 🧠 AI & Application Development
+
+I’m interested in integrating AI into useful desktop, development, and automation workflows.
+
+- Local LLM inference with Ollama.
+- Integrating language and vision models into Python applications.
+- Model APIs and prompt design.
+- Document and image processing pipelines.
+- Interfaces for AI-powered tools.
+- Packaging Python applications for Windows.
+
+<p>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Qwen-615EFF?style=flat" alt="Qwen">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite">
+</p>
+
+## 🛠️ Technology & Tools
+
+| Area | Technologies |
 |---|---|
-| Backend & API Testing | REST API, service-layer validation, business logic, integration and system testing |
-| Distributed Systems | Microservices, asynchronous integrations, message brokers, inter-service communication |
-| Data & Diagnostics | SQL, database validation, log analysis, defect investigation |
-| Test Automation | Python, Selenium, Pytest, Requests, Page Object Model, Allure |
-| Test Architecture | Reusable fixtures, configuration management, environment-based test execution |
-| Quality Engineering | Functional, regression, smoke, integration and exploratory testing |
+| **Languages** | Python, SQL, PowerShell |
+| **Testing** | pytest, test automation, API/UI testing |
+| **AI & LLM** | Ollama, Qwen, local language and vision models |
+| **Application development** | Streamlit, REST APIs, CLI applications |
+| **Data & storage** | SQLite, JSON |
+| **Automation** | Python scripting, Windows automation |
+| **Build & delivery** | PyInstaller, Git, GitHub |
+| **Environment** | Windows, PowerShell, virtual environments |
+
+## 🔧 Additional Interests
+
+- Command-line applications and utilities.
+- Windows administration and PowerShell scripting.
+- Data processing and file automation.
+- Application packaging and release workflows.
+- Technical documentation and project organization.
+- Troubleshooting, debugging, and improving existing systems.
+
+## 📌 What You'll Find Here
+
+1. **Python automation** — scripts, utilities, and repeatable workflows.
+2. **Software quality** — automated testing and tools that improve reliability.
+3. **AI development** — local models and AI-powered applications.
+4. **Developer tooling** — CLI utilities, integrations, and Windows tools.
+
+I prefer projects with a clear purpose, understandable setup instructions, and practical results.
 
 ---
 
-## 🚀 DEVELOPMENT & AI PROJECTS
+<div align="center">
 
-### 01 / LocalMind — Local AI Assistant
+### Thanks for stopping by!
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/redrepublics/LocalMind/master/assets/images/localmind-logo.png" width="130" alt="LocalMind logo">
-</p>
+*Build · Automate · Test · Improve*
 
-**A lightweight local web interface for working with AI language models through Ollama.**
-
-[![LocalMind](https://img.shields.io/badge/Project-LocalMind-20B486?style=for-the-badge)](https://github.com/redrepublics/LocalMind)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com/)
-
-LocalMind is a personal project focused on exploring local language models and building a simple, practical interface for interacting with them.
-
-**Key features:**
-
-- Local AI chat powered by Ollama.
-- Integration with the Ollama HTTP API.
-- Support for installed language models, including Qwen3 8B.
-- Streaming responses.
-- Document text extraction from PDF, DOCX, TXT, Markdown and other formats.
-- Configurable system prompt, temperature and token limits.
-- Markdown and JSON export.
-- Windows executable packaging with PyInstaller.
-- Launcher logic for checking Ollama availability and the selected model.
-
-**Technology stack:**
-
-`Python` · `Streamlit` · `Ollama` · `REST API` · `Requests` · `PyInstaller` · `pypdf` · `python-docx` · `Markdown` · `JSON`
-
-**Project links:**
-
-- [GitHub Repository](https://github.com/redrepublics/LocalMind)
-- [Latest Release](https://github.com/redrepublics/LocalMind/releases/latest)
-
----
-
-### 02 / Pytest Environment Resolver
-
-**Environment configuration and test execution management**
-
-A Python utility for selecting execution environments and dynamically loading environment-specific configuration.
-
-**Implementation highlights:**
-
-- Environment selection: `dev`, `test`, `prod`.
-- YAML-based environment mapping.
-- Separate JSON configuration files.
-- Dynamic loading of base URLs and test credentials.
-- Pytest command-line options and configuration hooks.
-- Shared test configuration through fixtures.
-
-**Repository:** [pytest-env-resolver](https://github.com/redrepublics/pytest-env-resolver)
-
----
-
-### 03 / Selenium Geolocation Automation
-
-**Browser and IP-based geolocation testing**
-
-An automation project for validating geolocation behavior across browser UI and external IP geolocation services.
-
-**Implementation highlights:**
-
-- Browser geolocation emulation.
-- Chrome DevTools Protocol integration.
-- IP geolocation lookup.
-- UI and API data validation.
-- Automated test execution with Pytest.
-
-**Repository:** [selenium-geolocation-automation](https://github.com/redrepublics/selenium-geolocation-automation)
-
----
-
-## 🧩 QA AUTOMATION FRAMEWORKS
-
-### Selenium + Pytest + Allure
-
-Python-based UI test automation framework featuring:
-
-- Selenium WebDriver.
-- Pytest fixtures and parametrization.
-- Allure reporting.
-- Reusable test utilities.
-- Structured test execution.
-
-**Repository:** [selenium-pytest-allure-framework](https://github.com/redrepublics/selenium-pytest-allure-framework)
-
----
-
-## 🎯 CURRENT FOCUS
-
-- Expanding Python-based UI and API automation.
-- Developing reusable testing utilities.
-- Improving automation architecture and test design.
-- Exploring local LLMs and AI-powered developer tools.
-- Building practical Python applications.
-- Improving software reliability and maintainability.
-
----
-
-## 🔗 CONNECT
-
-- [GitHub](https://github.com/redrepublics)
-- [LinkedIn](https://www.linkedin.com/in/владислав-жеребьёв-48879521b/)
-- [Habr Career](https://career.habr.com/vjerebiov)
-
----
-
-<p align="center">
-  <strong>QA is not just about finding defects.</strong><br>
-  It is about understanding systems, managing risk, and building confidence in software.
-</p>
-
-<p align="center">
-  ✦ Building. Testing. Learning. Improving.
-</p>
+</div>
