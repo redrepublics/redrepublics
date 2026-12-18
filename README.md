@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm redrepublics 👋
+# Hi, I'm Vlad 👋
 
 ### Python Developer · QA Automation · AI Applications
 
