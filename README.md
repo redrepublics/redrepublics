@@ -1,231 +1,199 @@
-# QA Automation & Python Projects
+# Hi, I'm Vlad 👋
+
+### Python Developer · QA Automation · AI Applications
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![QA
+Automation](https://img.shields.io/badge/QA-Automation-167D9A?style=for-the-badge)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Allure](https://img.shields.io/badge/Allure-Report-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
+![BDD](https://img.shields.io/badge/BDD-Gherkin-8A2BE2?style=for-the-badge)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
+![Camunda](https://img.shields.io/badge/Camunda-Workflow-FC5D0D?style=for-the-badge)
+![Requests](https://img.shields.io/badge/Requests-2A6DB2?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-Практические проекты на Python: автоматизация UI- и API-тестирования,
-разработка вспомогательных инструментов для Pytest, CI-сборки в Jenkins,
-контейнеризированные Linux-окружения и приложения с локальными
-AI-моделями.
+I build Python tools, automate testing workflows, and develop practical
+applications powered by local AI.
 
-> Репозитории представлены как учебные, демонстрационные и pet-проекты.
-> Описание отражает функциональность, заявленную в самих проектах; это
-> не перечень коммерческих внедрений.
+------------------------------------------------------------------------
 
-## Основные проекты
+## 👨‍💻 About
 
-### 1. Selenium Pytest Allure Framework
+My main areas of interest are Python test automation, software
+development, and artificial intelligence.
 
-**UI-автоматизация тестирования веб-приложения SauceDemo.**
+I build practical tools --- from scripts and command-line utilities to
+applications powered by locally running AI models. I value clear
+architecture, reproducible workflows, useful documentation, and
+solutions that address real tasks.
 
-Фреймворк демонстрирует организацию переиспользуемой инфраструктуры
-автотестирования: Page Object Model, фикстуры, параметризацию,
-BDD-сценарии, конфигурацию окружений и Allure-отчёты.
+-   🧪 **QA & Test Automation** --- Python-based automated testing, test
+    design, regression checks, API and UI automation, and maintainable
+    test workflows.
+-   🐍 **Python Development** --- scripting, application logic, CLI
+    utilities, integrations, data processing, and automation of
+    repetitive tasks.
+-   🤖 **Artificial Intelligence** --- local LLMs, AI-powered
+    applications, model integration, and multimodal workflows.
+-   ⚙️ **Automation & Tooling** --- Python utilities, test
+    infrastructure, environment configuration, and tools that reduce
+    repetitive work.
+-   🖥️ **Windows Tools** --- applications and automation for the Windows
+    environment.
+-   🔄 **CI/CD** --- automated test execution with Jenkins, build
+    workflows, and test report publication.
 
-**Что реализовано:** - автоматизация сценариев авторизации и работы с
-корзиной; - Page Object Model и базовые методы взаимодействия с
-элементами; - параметризованные проверки и Pytest-маркеры; -
-BDD-сценарии на Gherkin с использованием Pytest-BDD; - выбор окружения
-через `--env` и YAML-конфигурацию; - формирование Allure-отчётов.
+## 🚀 Featured Project
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Pytest-BDD](https://img.shields.io/badge/Pytest--BDD-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
+### [LocalMind](https://github.com/redrepublics/LocalMind)
 
-[Открыть
-репозиторий](https://github.com/redrepublics/selenium-pytest-allure-framework)
+A local AI workspace for chatting with models running on your own
+computer.
 
-### 2. Selenium Geolocation Automation
+LocalMind combines a chat interface with Ollama and local AI models. It
+can select a model for text or image tasks, process documents, and store
+conversation history locally.
 
-**UI- и API-проверки геолокации.**
+**Highlights** - 💬 Chat with locally hosted language models. - 🧠
+Automatic model selection for text and image input. - 🖼️ Image
+understanding through a vision model. - 📄 Document processing. - 🗃️
+Local conversation storage with SQLite. - ⚡ Streaming responses. - 📦
+Windows executable build.
 
-Проект проверяет получение координат двумя способами: через Browser
-Geolocation в браузере и через внешний IP-geolocation API. Результаты
-сопоставляются в рамках тестового запуска.
-
-**Что реализовано:** - UI-автоматизация с Selenium WebDriver и Chrome
-DevTools Protocol; - получение координат через браузер и API; -
-использование Requests для HTTP-запросов; - Pytest fixtures, маркеры,
-`skip` и `xfail`; - передача данных между UI- и API-тестами через
-`request.config`; - Allure-отчёты.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge&logo=python&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
-
-[Открыть
-репозиторий](https://github.com/redrepublics/selenium-geolocation-automation)
-
-### 3. Pytest Env Resolver
-
-**Управление конфигурацией тестовых окружений.**
-
-Инструмент демонстрирует выбор окружения и динамическую загрузку
-конфигурации для UI-автотестов. Цель --- запускать одни и те же тесты в
-разных окружениях без изменения тестового кода.
-
-**Что реализовано:** - централизованная конфигурация окружений; -
-конфигурационные файлы YAML и JSON; - разделение Page Objects, тестовых
-данных и локаторов; - Pytest fixtures и логика выбора окружения.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
-
-[Открыть
-репозиторий](https://github.com/redrepublics/pytest-env-resolver)
-
-### 4. QA Automation Jenkins Demo
-
-**Демонстрация CI-сборок и публикации Allure Report в Jenkins.**
-
-Небольшой тестовый проект, предназначенный для отработки полного цикла
-автоматизированного запуска тестов в Jenkins: получение исходного кода
-из GitHub, подготовка Python-окружения, установка зависимостей, запуск
-Pytest и публикация результатов.
-
-**Что демонстрирует проект:** - подключение GitHub-репозитория к Jenkins
-Job; - настройку сборки для Windows- и Linux-агентов; - создание
-виртуального окружения и установку зависимостей; - запуск Pytest в
-рамках Build Step; - генерацию `allure-results` через `pytest.ini`; -
-публикацию Allure Report с помощью Jenkins Allure Plugin; - корректную
-обработку exit code тестового запуска.
-
-**Логика CI-процесса:**
-
-text GitHub \| v Jenkins Job \| v Checkout source code \| v Prepare
-Python environment \| v Install dependencies \| v Run Pytest \| v
-allure-results \| v Jenkins Allure Plugin \| v Allure Report
-
-**Пример команд для Linux-агента:**
-
-bash python3 -m venv .venv .venv/bin/python -m pip install -r
-requirements.txt .venv/bin/python -m pytest test
-
-**Пример команд для Windows-агента:**
-
-bat python -m venv .venv call .venv`\Scripts`{=tex}`\activate`{=tex}.bat
-python -m pip install -r requirements.txt python -m pytest test
-
-Папка результатов задаётся в `pytest.ini`:
-
-ini \[pytest\] addopts = --alluredir=allure-results
-
-В Jenkins после выполнения тестов настраивается post-build action
-**Allure Report** с путём `allure-results`. Jenkins Allure Plugin
-использует эти файлы для построения HTML-отчёта.
-
-**Важный момент:** ненулевой exit code Pytest должен доходить до
-Jenkins. Не следует добавлять `|| true`, так как это скрывает падения
-тестов и искажает статус сборки. Если в наборе есть намеренно падающие
-тесты, `FAILURE` является ожидаемым результатом такой демонстрации.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
--   [GitHub
-    repository](https://github.com/redrepublics/qa_automation_jenkins_demo)
--   [Jenkins
-    Job](https://jenkins.qa.guru/job/qa_automation_jenkins_demo/)
-
-### 5. LocalMind
-
-**Локальное Python-приложение для работы с AI-моделями.**
-
-Приложение предоставляет интерфейс для общения с локальными моделями
-через Ollama, анализа документов и изображений, потоковой генерации
-ответов и хранения истории диалогов.
-
-**Что реализовано:** - чат с локальными языковыми моделями; -
-автоматический выбор текстовой или Vision-модели; - анализ изображений и
-документов; - потоковая генерация ответов; - хранение истории в
-SQLite; - экспорт ответов и истории; - сборка Windows-приложения.
+**Stack:** Python · Streamlit · Ollama · Qwen · SQLite · PyInstaller
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![PyInstaller](https://img.shields.io/badge/PyInstaller-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-[Открыть репозиторий](https://github.com/redrepublics/LocalMind)
+## 🧪 QA Automation & Testing
 
-### 6. Selenium from UI Form
+I'm particularly interested in making testing repeatable, maintainable,
+and useful throughout the development lifecycle.
 
-**Набор UI-автотестов для форм и авторизации.**
+-   Python test automation with **pytest**.
+-   **UI automation** with Selenium WebDriver.
+-   **API testing and automation** with Python and Requests.
+-   Unit, integration, API, UI, and end-to-end testing.
+-   Fixtures, parametrization, test data management, mocking, and
+    reusable test utilities.
+-   Regression testing, defect reproduction, and validation of
+    application behavior.
+-   Page Object Model and maintainable test architecture.
+-   Test reporting with **Allure**.
+-   **CI workflows with Jenkins** --- running automated tests as part of
+    builds and publishing test reports.
+-   Configuration-driven test execution and environment selection.
+-   Automation scripts and utilities for reducing manual and repetitive
+    testing tasks.
 
-В репозитории выделены отдельные группы тестов для сценариев
-аутентификации и работы с текстовыми полями. Используются Page
-Object-подход, фикстуры, тестовые данные и локаторы.
+### BDD, Gherkin & test scenarios
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+I'm also interested in Behavior-Driven Development and readable,
+business-oriented test scenarios.
 
-[Открыть
-репозиторий](https://github.com/redrepublics/selenuim_from_ui_form)
+-   **BDD** --- expressing expected application behavior through
+    scenarios.
+-   **Gherkin** --- `Given / When / Then` syntax for describing test
+    behavior.
+-   **pytest-bdd** --- connecting Gherkin scenarios with Python step
+    definitions and pytest.
+-   **Cucumber** --- a widely used BDD framework and part of the broader
+    BDD ecosystem.
+-   **Camunda** --- workflow and business process automation platform;
+    relevant to process-oriented automation and understanding end-to-end
+    business flows.
 
-### 7. Docker Ubuntu Training
+These technologies represent the testing and automation ecosystem and
+areas of interest. Specific tools used in each project are described in
+that repository.
 
-**Учебное Linux-окружение на базе Ubuntu и Docker.**
+### CI/CD and Jenkins
 
-Проект поднимает Ubuntu 24.04 в контейнере и предоставляет практическую
-среду для работы с Linux CLI, Docker Compose, сетевыми инструментами,
-SSH и общими папками.
+I use Jenkins as part of the Python test automation workflow: source
+checkout, dependency installation, automated test execution, and test
+report publication.
 
-**Что реализовано:** - подготовка окружения Windows + WSL 2 + Docker
-Desktop; - сборка и запуск Ubuntu-контейнера; - управление контейнером
-через Python-меню; - просмотр статуса и логов, перезапуск и
-пересборка; - подключение к контейнеру через shell и SSH; - проброс
-портов и bind mount общей папки.
+A typical pipeline:
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+1.  Checkout source code from Git.
+2.  Prepare a Python environment and install dependencies.
+3.  Run automated tests with pytest.
+4.  Save Allure raw results to `allure-results`.
+5.  Generate and publish the Allure report in Jenkins.
 
-[Открыть
-репозиторий](https://github.com/redrepublics/docker-ubuntu-training)
+This connects automated checks with the build process and makes test
+results available after each run.
 
-## Общий технологический профиль
+![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-Automated_Tests-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Allure](https://img.shields.io/badge/Allure-Test_Reports-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
 
-  ---------------------------------------------------------------------
-  Направление                        Инструменты и технологии
-  ---------------------------------- ----------------------------------
-  Язык и автоматизация               Python
+## 🧠 AI & Application Development
 
-  UI Automation                      Selenium WebDriver, Page Object
-                                     Model
+I'm interested in integrating AI into useful desktop, development, and
+automation workflows.
 
-  Test Framework                     Pytest, Pytest-BDD, fixtures,
-                                     parametrization, markers
+-   Local LLM inference with Ollama.
+-   Integrating language and vision models into Python applications.
+-   Model APIs and prompt design.
+-   Document and image processing pipelines.
+-   Interfaces for AI-powered tools.
+-   Packaging Python applications for Windows.
 
-  API Testing                        Requests, REST API
+## 🛠️ Technology & Tools
 
-  Reporting                          Allure Report
+  Area                      Technologies
+  ------------------------- ------------------------------------------------------
+  Languages                 Python, SQL, PowerShell
+  Testing                   pytest, test automation, API/UI testing
+  UI Automation             Selenium WebDriver, Page Object Model
+  API Automation            Requests, REST APIs
+  BDD                       BDD, Gherkin, pytest-bdd, Cucumber ecosystem
+  Reporting                 Allure Report
+  CI/CD                     Jenkins, Git, GitHub
+  Workflow Automation       Camunda, process automation concepts
+  AI & LLM                  Ollama, Qwen, local language and vision models
+  Application development   Streamlit, REST APIs, CLI applications
+  Data & storage            SQLite, JSON
+  Automation                Python scripting, test utilities, Windows automation
+  Build & delivery          PyInstaller, Git, GitHub
+  Environment               Windows, PowerShell, virtual environments, Docker
 
-  CI/CD                              Jenkins, Git, GitHub
+## 🔧 Additional Interests
 
-  Конфигурация                       YAML, JSON
+-   Command-line applications and utilities.
+-   Python scripting and workflow automation.
+-   Windows administration and PowerShell scripting.
+-   Data processing and file automation.
+-   Application packaging and release workflows.
+-   Docker and Linux environments.
+-   Technical documentation and project organization.
+-   Troubleshooting, debugging, and improving existing systems.
+-   Test infrastructure and CI/CD improvements.
 
-  Контейнеризация и Linux            Docker, Docker Compose, Ubuntu,
-                                     WSL 2, SSH
+## 📌 What You'll Find Here
 
-  AI Applications                    Ollama, Qwen, Streamlit
+1.  **Python automation** --- scripts, utilities, test tools, and
+    repeatable workflows.
+2.  **Software quality** --- automated testing, API/UI checks, BDD
+    scenarios, and reporting.
+3.  **CI/CD and test infrastructure** --- Jenkins builds and automated
+    test execution.
+4.  **AI development** --- local models and AI-powered applications.
+5.  **Developer tooling** --- CLI utilities, integrations, and Windows
+    tools.
 
-  Хранение данных                    SQLite
-  ---------------------------------------------------------------------
+I prefer projects with a clear purpose, understandable setup
+instructions, and practical results.
 
-## GitHub
+------------------------------------------------------------------------
 
-[Все проекты и исходный код](https://github.com/redrepublics)
+### Thanks for stopping by!
+
+**Build · Automate · Test · Improve**
