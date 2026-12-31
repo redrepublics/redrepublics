@@ -1,6 +1,6 @@
 # Hi, I'm Vlad 👋
 
-### Python Developer · QA Automation · AI Applications
+### QA Automation · AI Applications
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![QA
