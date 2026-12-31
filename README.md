@@ -33,9 +33,9 @@ My main areas of interest are Python test automation, software development, and 
 I build practical tools — from scripts and command-line utilities to applications powered by locally running AI models. I value clear architecture, reproducible workflows, useful documentation, and solutions that address real tasks.
 
 - 🧪 **QA & Test Automation** — Python-based automated testing, test design, regression checks, API and UI automation, and maintainable test workflows.
-- 🐍 **Python Development** — scripting, application logic, CLI utilities, integrations, data processing, and automation of repetitive tasks.
+- 🐍 **Python Development** — scripting, application logic, CLI utilities, integrations, data processing, and automation of repetitive work.
 - 🤖 **Artificial Intelligence** — local LLMs, AI-powered applications, model integration, and multimodal workflows.
-- ⚙️ **Automation & Tooling** — Python utilities, test infrastructure, environment configuration, and tools that reduce repetitive work.
+- ⚙️ **Automation & Tooling** — Python utilities, test infrastructure, environment configuration, and tools that reduce repetitive tasks.
 - 🖥️ **Windows Tools** — applications and automation for the Windows environment.
 - 🔄 **CI/CD** — automated test execution with Jenkins, build workflows, and test report publication.
 - 🌐 **Backend Development** — REST APIs, FastAPI, database integration, request validation, and backend application testing.
@@ -100,7 +100,7 @@ The project combines backend development with a quality assurance perspective: b
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" alt="FastAPI"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="40" alt="SQLAlchemy"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" alt="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="40" alt="Pytest"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" height="28" alt="Pytest"/>
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -144,11 +144,120 @@ The project combines backend development with a quality assurance perspective: b
 
 Some testing and infrastructure capabilities are part of the development roadmap and are not presented as completed features.
 
-**Repository:**
-
 [![GitHub Repository](https://img.shields.io/badge/GitHub-TaskFlow_Repository-181717?style=for-the-badge&logo=github)](https://github.com/redrepublics/task_service_rest_api)
 
-[View TaskFlow — Source Code & Documentation](https://github.com/redrepublics/task_service_rest_api)
+---
+
+### [Selenium Pytest Allure Framework](https://github.com/redrepublics/selenium-pytest-allure-framework)
+
+A reusable Python-based **UI Test Automation Framework** built with Selenium WebDriver and Pytest.
+
+The project demonstrates how to organize maintainable browser automation: Page Object Model, reusable page methods, centralized test data, parametrized tests, BDD scenarios, environment configuration, and Allure reporting.
+
+**Highlights**
+
+- 🌐 **UI Automation** — browser interaction and automated user workflows with Selenium WebDriver.
+- 🧱 **Page Object Model** — reusable page methods, centralized locators, and maintainable test structure.
+- 🧪 **Pytest** — fixtures, parametrization, custom markers, and test organization.
+- 🥒 **BDD** — Gherkin feature files and Pytest-BDD scenarios.
+- 📊 **Allure Reporting** — detailed test reports with steps and attachments.
+- ⚙️ **Environment Configuration** — selecting test environments through the `--env` CLI option.
+- 🔐 **Test Data Management** — centralized authentication data and configuration.
+- 🏷️ **Test Categorization** — Smoke, Regression, Authorization, and UI test markers.
+
+**Technology Stack**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" width="40" alt="Selenium"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="40" alt="Pytest"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yaml/yaml-original.svg" width="40" alt="YAML"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"/>
+</p>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Pytest BDD](https://img.shields.io/badge/Pytest--BDD-Gherkin-8A2BE2?style=for-the-badge)
+![Allure](https://img.shields.io/badge/Allure-Reporting-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
+![PyYAML](https://img.shields.io/badge/PyYAML-Configuration-CB171E?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Stack:** Python · Selenium WebDriver · Pytest · Pytest-BDD · Allure · PyYAML · YAML · Git
+
+---
+
+### [Selenium Geolocation Automation](https://github.com/redrepublics/selenium-geolocation-automation)
+
+A Python-based project demonstrating **UI and API automation testing of geolocation functionality**.
+
+The project verifies location data obtained through a browser and an external API, then compares the results. It demonstrates browser geolocation configuration, Chrome DevTools Protocol, API requests, and coordinated UI/API test execution.
+
+**Highlights**
+
+- 🌍 **Browser Geolocation** — testing location access through the browser.
+- 🧭 **Chrome DevTools Protocol** — configuring browser geolocation permissions and emulating test coordinates.
+- 🌐 **Selenium WebDriver** — browser interaction and explicit waits.
+- 📡 **API Testing** — sending GET requests and validating JSON responses.
+- 🔄 **UI / API Comparison** — comparing coordinates obtained through browser and API workflows.
+- 🧪 **Pytest** — fixtures, custom markers, shared test data, `skip`, and `xfail`.
+- 📊 **Allure Reporting** — organizing test results with Feature, Story, Title, and Steps.
+
+**Technology Stack**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" width="40" alt="Selenium"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="40" alt="Pytest"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="40" alt="Chrome"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"/>
+</p>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-API_Testing-2A6DB2?style=for-the-badge)
+![Allure](https://img.shields.io/badge/Allure-Reporting-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome-DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+
+**Stack:** Python · Selenium WebDriver · Pytest · Requests · Chrome DevTools Protocol (CDP) · Allure
+
+---
+
+### [Pytest Environment Resolver](https://github.com/redrepublics/pytest-env-resolver)
+
+A Python-based **test environment configuration and resolution project** designed to run the same UI tests across multiple environments without changing the test code.
+
+The project demonstrates centralized configuration management, dynamic loading of environment-specific settings, and integration with Pytest fixtures and Page Object-based UI automation.
+
+**Highlights**
+
+- ⚙️ **Environment Selection** — choosing `dev`, `test`, or `prod` execution environments.
+- 📁 **Centralized Configuration** — managing environment settings through YAML and JSON files.
+- 🔄 **Dynamic Configuration Loading** — resolving URLs and test credentials for the selected environment.
+- 🧪 **Pytest Integration** — passing configuration through fixtures and command-line options.
+- 🌐 **UI Automation** — integrating environment configuration with Selenium WebDriver and Page Objects.
+- 📊 **Allure Reporting** — generating reports for automated test runs.
+- 🧩 **Separation of Concerns** — keeping environment settings separate from test implementation.
+
+**Technology Stack**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="40" alt="Pytest"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" width="40" alt="Selenium"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yaml/yaml-original.svg" width="40" alt="YAML"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"/>
+</p>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-Configuration-CB171E?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-Configuration-000000?style=for-the-badge&logo=json&logoColor=white)
+![Allure](https://img.shields.io/badge/Allure-Reporting-FF6A00?style=for-the-badge&logo=allure&logoColor=white)
+
+**Stack:** Python · Pytest · Selenium WebDriver · YAML · JSON · Pytest Fixtures · Page Object Model · Allure
 
 ---
 
@@ -177,8 +286,6 @@ I'm also interested in Behavior-Driven Development and readable, business-orient
 - **pytest-bdd** — connecting Gherkin scenarios with Python step definitions and pytest.
 - **Cucumber** — a widely used BDD framework and part of the broader BDD ecosystem.
 - **Camunda** — workflow and business process automation platform; relevant to process-oriented automation and understanding end-to-end business flows.
-
-These technologies represent the testing and automation ecosystem and areas of interest. Specific tools used in each project are described in that repository.
 
 ### CI/CD and Jenkins
 
@@ -226,6 +333,7 @@ I'm interested in integrating AI into useful desktop, development, and automatio
 | BDD | BDD, Gherkin, pytest-bdd, Cucumber ecosystem |
 | Reporting | Allure Report |
 | CI/CD | Jenkins, Git, GitHub |
+| Configuration | YAML, JSON, Pytest CLI options, environment management |
 | Workflow Automation | Camunda, process automation concepts |
 | AI & LLM | Ollama, Qwen, local language and vision models |
 | Application Development | Streamlit, REST APIs, CLI applications |
