@@ -1,4 +1,6 @@
-# Hi, I'm Vlad 👋
+
+
+# 👋 Hi, I'm Vlad 👋
 
 ### QA Automation · AI Applications · Backend Development
 
@@ -58,12 +60,17 @@ LocalMind combines a chat interface with Ollama and local AI models. It can sele
 - ⚡ Streaming responses.
 - 📦 Windows executable build.
 
-**Stack:** Python · Streamlit · Ollama · Qwen · SQLite · PyInstaller
+**Technology Stack**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="40" alt="Streamlit"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Ollama-Local_LLM-000000?style=for-the-badge" height="28" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/PyInstaller-Windows_Build-3776AB?style=for-the-badge" height="28" alt="PyInstaller"/>
+</p>
+
+**Stack:** Python · Streamlit · Ollama · Qwen · SQLite · PyInstaller
 
 ---
 
@@ -258,3 +265,4 @@ I prefer projects with a clear purpose, understandable setup instructions, and p
 ### Thanks for stopping by!
 
 **Build · Automate · Test · Improve**
+
